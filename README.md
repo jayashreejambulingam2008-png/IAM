@@ -150,6 +150,7 @@ The IAM user login requires the AWS account ID.
 6. Verify that the user can view the bucket and its objects.
 
 This confirms that the IAM policy is providing S3 read access.
+
 <img width="545" height="245" alt="Screenshot 2026-12-08 085532" src="https://github.com/user-attachments/assets/69b7860d-0486-4f58-b2b0-22113ecc9b78" />
 
 
